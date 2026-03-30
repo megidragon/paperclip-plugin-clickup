@@ -2,22 +2,46 @@
   "name": "paperclip-plugin-clickup",
   "version": "0.2.0",
   "type": "module",
-  "description": "Paperclip plugin to sync tasks from ClickUp",
+  "description": "PaperclipAI plugin to import and sync tasks from ClickUp",
   "author": "Agustin <desarrollo2@busae.com>",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/megidragon/paperclip-plugin-clickup"
+  },
+  "bugs": {
+    "url": "https://github.com/megidragon/paperclip-plugin-clickup/issues"
+  },
+  "keywords": [
+    "paperclip",
+    "paperclipai",
+    "plugin",
+    "clickup",
+    "task-sync",
+    "connector"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist/",
+    "worker.js",
+    "manifest.js"
+  ],
   "paperclipPlugin": {
     "manifest": "./manifest.js",
     "worker": "./worker.js"
   },
   "scripts": {
     "build": "tsc",
-    "dev": "tsc --watch"
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
   },
   "dependencies": {
     "@paperclipai/plugin-sdk": "^2026.325.0"
   },
   "devDependencies": {
-    "typescript": "^5.7.3",
-    "@types/node": "^24.6.0"
+    "@types/node": "^24.6.0",
+    "typescript": "^5.7.3"
   }
 }

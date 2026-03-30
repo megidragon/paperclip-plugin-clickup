@@ -3,7 +3,7 @@ import type { PaperclipPluginManifestV1 } from "@paperclipai/plugin-sdk";
 const manifest: PaperclipPluginManifestV1 = {
   id: "paperclip-plugin-clickup",
   apiVersion: 1,
-  version: "0.1.0",
+  version: "0.2.0",
   displayName: "ClickUp Sync",
   description:
     "Import and sync tasks from ClickUp into Paperclip issues. Supports scheduled sync and manual import.",
